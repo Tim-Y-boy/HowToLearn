@@ -1,0 +1,30 @@
+{
+  "name": "howtolearn-skills",
+  "id": "howtolearn-skills",
+  "owner": {
+    "name": "Tim-Y-boy"
+  },
+  "metadata": {
+    "description": "技术教程写作技能 - 创建结构化、新手友好的中文技术学习文档",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "howtolearn-skills",
+      "source": "./",
+      "description": "结构化技术教程写作方法：生活类比、ASCII图表、可运行代码示例、决策流程图、速查表等规范",
+      "version": "1.0.0",
+      "author": {
+        "name": "Tim-Y-boy"
+      },
+      "keywords": [
+        "tutorial",
+        "writing",
+        "chinese",
+        "technical-writing",
+        "guide"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

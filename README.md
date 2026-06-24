@@ -46,11 +46,8 @@
 # 1. 克隆仓库
 git clone https://github.com/Tim-Y-boy/HowToLearn.git
 
-# 2. 复制到你的项目（项目级）
-cp -r HowToLearn/.claude/skills/ your-project/.claude/skills/
-
-# 或者复制到全局（所有项目生效）
-cp -r HowToLearn/.claude/skills/ ~/.claude/skills/
+# 2. 复制到全局技能目录（所有项目生效）
+cp -r HowToLearn ~/.claude/skills/howtolearn-skills
 
 # 3. 重启 Claude Code
 ```
@@ -77,7 +74,7 @@ cp -r HowToLearn/.claude/skills/ ~/.claude/skills/
 
 打开这个链接，复制全部内容：
 
-👉 [technical-tutorial-writing.md](https://github.com/Tim-Y-boy/HowToLearn/blob/main/.claude/skills/technical-tutorial-writing.md)
+👉 [SKILL.md](https://github.com/Tim-Y-boy/HowToLearn/blob/main/skills/technical-tutorial-writing/SKILL.md)
 
 或者直接复制下面这段精简版：
 
@@ -213,10 +210,13 @@ cp -r HowToLearn/.claude/skills/ ~/.claude/skills/
 
 ```
 HowToLearn/
-├── .claude/
-│   └── skills/
-│       └── technical-tutorial-writing.md    ← Skill 文件
-└── README.md                                ← 你正在看的文件
+├── .claude-plugin/
+│   ├── plugin.json                         ← 插件元数据
+│   └── marketplace.json                    ← 市场列表
+├── skills/
+│   └── technical-tutorial-writing/
+│       └── SKILL.md                        ← 技能文件
+└── README.md                               ← 你正在看的文件
 ```
 
 ## License

@@ -1,0 +1,11 @@
+{
+  "name": "howtolearn-skills",
+  "description": "技术教程写作技能 - 用于创建高质量、结构化的中文技术学习文档",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tim-Y-boy"
+  },
+  "license": "MIT",
+  "keywords": ["tutorial", "writing", "chinese", "technical-writing", "guide"],
+  "skills": ["./skills/technical-tutorial-writing"]
+}
