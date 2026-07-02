@@ -16,7 +16,7 @@ Write tutorials that a complete beginner can follow. Every document follows the 
 Every tutorial MUST follow this section order:
 
 ```
-一、XXX 是什么              ← 一句话说明 + 生活类比 + 现实应用
+一、XXX 是什么              ← 一句话说明 + 生活类比 + **痛点场景与诞生背景** + 现实应用
 二、安装与环境               ← 安装命令 + 验证方法
 三、核心概念                 ← 用表格和ASCII图解释
 四、基础操作/入门             ← 可运行的代码示例
@@ -42,7 +42,28 @@ XXX 是一个 **简洁说明** —— 一句话概括它解决什么问题。
 
 Always before any technical detail. A reader who knows nothing should understand what this thing IS after reading one line.
 
-### 2. Use Life Analogies for Every Abstract Concept
+### 2. Tell the Origin Story — What Pain Drove the Creation
+
+Every technology was created to solve a specific, concrete problem. Open the "是什么" section with a vivid origin story:
+
+```markdown
+### 这个技术是怎么来的 —— 痛点与诞生背景
+
+**2003 年，JPMorgan（摩根大通）的交易大厅。**
+他们有一个问题：每天有成千上万笔交易……（具体场景描述）
+**痛点在哪儿？**（列出具体的痛苦，不是抽象概念）
+**所以 XXX 解决的核心痛点是：**（一句话总结）
+```
+
+Requirements for the origin story:
+- Use a **specific company, year, team** (not "某公司" — give it a name, even if reconstructed from public knowledge)
+- Describe the **concrete scenario before** the technology existed (what people had to endure)
+- List pain points as **observable symptoms** (systems crashing, money lost, weeks of waiting), not abstract problems
+- End with one sentence: **"所以 XXX 解决的核心痛点是：..."**
+
+Every technology has an origin story. Tell it. Readers remember stories — they forget feature lists.
+
+### 3. Use Life Analogies for Every Abstract Concept
 
 ```markdown
 | 框架 | 类比 | 特点 |
@@ -54,7 +75,7 @@ Always before any technical detail. A reader who knows nothing should understand
 
 Every comparison table should include a relatable analogy column. Abstract concepts MUST have a concrete comparison before the technical explanation.
 
-### 3. Draw ASCII Diagrams for Architecture and Flow
+### 4. Draw ASCII Diagrams for Architecture and Flow
 
 ```markdown
 ```
@@ -69,7 +90,7 @@ Use ASCII for:
 
 NOT for: reference data (use tables), code (use code blocks).
 
-### 4. Show Before/After or Bad/Good Comparisons
+### 5. Show Before/After or Bad/Good Comparisons
 
 ```markdown
 ❌ 低效做法：
@@ -82,7 +103,7 @@ NOT for: reference data (use tables), code (use code blocks).
 
 Every tip should contrast wrong vs right approach. Readers learn more from mistakes than perfect examples.
 
-### 5. Make Every Code Example Runnable
+### 6. Make Every Code Example Runnable
 
 Requirements for code blocks:
 - Include import statements
@@ -100,7 +121,7 @@ print(df.shape)  # 输出: (1000, 5)
 ```
 ```
 
-### 6. Include a Decision Flowchart for "Which One to Pick"
+### 7. Include a Decision Flowchart for "Which One to Pick"
 
 Every document that compares options MUST include a decision guide:
 
@@ -113,7 +134,7 @@ Every document that compares options MUST include a decision guide:
 
 Never list options without telling the reader which to choose.
 
-### 7. End With a Quick-Reference Table
+### 8. End With a Quick-Reference Table
 
 Every document should have a lookup table readers can scan in 10 seconds:
 
@@ -124,7 +145,7 @@ Every document should have a lookup table readers can scan in 10 seconds:
 | 查看日志 | `docker compose logs -f` | 实时追踪 |
 ```
 
-### 8. Include a "Complete Real-World Example" Section
+### 9. Include a "Complete Real-World Example" Section
 
 At least one end-to-end example that:
 - Starts from raw data / empty project
@@ -134,7 +155,7 @@ At least one end-to-end example that:
 
 This is the most valuable section. Prioritize making it work.
 
-### 9. Tie to the User's Project When Possible
+### 10. Tie to the User's Project When Possible
 
 If the user has an active project, reference it:
 
@@ -148,7 +169,7 @@ CMD ["uvicorn", "src.uds_agent.api:app", ...]
 
 This makes abstract knowledge concrete and immediately useful.
 
-### 10. Use Chinese for Chinese-Speaking Users
+### 11. Use Chinese for Chinese-Speaking Users
 
 Default to Chinese when the user communicates in Chinese:
 - Section headers: `## 一、基础概念`
@@ -172,7 +193,7 @@ Default to Chinese when the user communicates in Chinese:
 
 Before delivering a tutorial, verify:
 
-- [ ] Opens with one-sentence explanation + life analogy
+- [ ] Opens with one-sentence explanation + pain-point origin story (specific company/year/scenario) + life analogy
 - [ ] Has at least 2 comparison tables
 - [ ] Has at least 1 ASCII diagram
 - [ ] Has at least 1 runnable code example with output
@@ -189,6 +210,7 @@ Before delivering a tutorial, verify:
 |-------------|---------|---------|
 | Wall of text without visual breaks | Readers scan, they don't read | Use tables, diagrams, code blocks every 10-15 lines |
 | No analogy for abstract concepts | Beginners can't anchor | Always compare to something familiar |
+| Jumping straight to features without origin story | Reader doesn't know WHY this exists | Tell the pain point: "2003年某公司遇到了X问题，所以造了Y" |
 | "Simple" examples with foo/bar | Not relatable | Use realistic domain data (cars, users, products) |
 | Only showing final result | How did you get there? | Show step-by-step with intermediate outputs |
 | Listing options without recommending | Reader is more confused | Always include a decision flowchart |
